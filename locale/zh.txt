@@ -1,0 +1,155 @@
+#: locale=zh
+
+## 媒體
+
+### 圖片
+imlevel_2CEB0FBE_23BF_5146_41B8_B3061947B0BB.url = media/map_30119414_2139_E3B5_4159_80016426F3C8_zh_0.webp
+imlevel_2CEB6FBF_23BF_5146_41B3_F8FE36E2784A.url = media/map_30119414_2139_E3B5_4159_80016426F3C8_zh_1.webp
+imlevel_2CEB7FBF_23BF_5146_41B4_D143BDB6C69D.url = media/map_30119414_2139_E3B5_4159_80016426F3C8_zh_2.webp
+imlevel_2CEAF041_23BF_4F3A_41B6_A6C9811C81F6.url = media/map_3486ED57_210B_5DB3_418A_C11F5428F9D4_zh_0.webp
+imlevel_2CEAD041_23BF_4F3A_41BF_381DEA7662F1.url = media/map_3486ED57_210B_5DB3_418A_C11F5428F9D4_zh_1.webp
+imlevel_2CD53041_23BF_4F3A_41B3_082816996FB4.url = media/map_3486ED57_210B_5DB3_418A_C11F5428F9D4_zh_2.webp
+imlevel_2CD53042_23BF_4F3E_41B7_2F80A2559552.url = media/map_3486ED57_210B_5DB3_418A_C11F5428F9D4_zh_3.webp
+
+### 平面圖
+
+### 影片
+videolevel_2CEFFF21_23BF_517A_41C1_A6A0A35C3AED.posterURL = media/video_01F46F63_187A_6132_419C_40A550B1766F_poster_zh.jpg
+videolevel_2CEFFF21_23BF_517A_41C1_A6A0A35C3AED.url = media/video_01F46F63_187A_6132_419C_40A550B1766F_zh.mp4
+videolevel_2CE8FF95_23BF_515A_4194_D4EBEE62CBCE.posterURL = media/video_03F0E957_1876_6113_41B2_56F28F221787_poster_zh.jpg
+videolevel_2CE8FF95_23BF_515A_4194_D4EBEE62CBCE.url = media/video_03F0E957_1876_6113_41B2_56F28F221787_zh.mp4
+videolevel_2CE81F76_23BF_51C6_41A6_B4CAFABE123A.posterURL = media/video_0F7F13C9_1855_A17F_41A6_875EF3C03187_poster_zh.jpg
+videolevel_2CE81F76_23BF_51C6_41A6_B4CAFABE123A.url = media/video_0F7F13C9_1855_A17F_41A6_875EF3C03187_zh.mp4
+
+### 影片字幕
+
+### 標題
+panorama_1C92CB4F_17CA_A172_4194_57257D52C54D.label = IMG_20251211_104544_812
+panorama_1D19A8A0_17CA_6F2E_41B4_90E22882FBFC.label = IMG_20251211_104605_119
+panorama_1D0043EF_17CD_A132_41B1_6CF8AC956A0D.label = IMG_20251211_104619_519
+panorama_1D0022F9_17CD_A31F_41B6_802F812DDB74.label = IMG_20251212_083107_618
+panorama_1D0558E5_17CD_AF36_41AD_620A39713B65.label = IMG_20251212_083129_684
+panorama_1D050EB0_17CD_A32D_41AF_FCFD53F7AC4F.label = IMG_20251212_083521_701
+panorama_1D05346F_17CE_6733_41A4_8954EDAE1D92.label = IMG_20251212_083534_051
+panorama_1D05CA3C_17CE_6315_41B5_60BBFE145E0F.label = IMG_20251212_083546_143
+panorama_1D05B026_17CE_7F35_41AF_D263C788B7CC.label = IMG_20251212_083600_884
+panorama_1D059B88_17CE_61FE_41B6_6478946A2155.label = IMG_20251212_083637_648
+panorama_1D06B156_17CE_A112_4199_1F1A6EF109C9.label = IMG_20251212_083656_734
+album_3039D3C4_2014_8587_4177_132C22E82970_0.label = T-10631081
+video_01F46F63_187A_6132_419C_40A550B1766F.label = video-output-70D63690-83B9-4824-A720-7E5BF974BC7F-1
+video_03F0E957_1876_6113_41B2_56F28F221787.label = video-output-70D63690-83B9-4824-A720-7E5BF974BC7F-1
+video_0F7F13C9_1855_A17F_41A6_875EF3C03187.label = vidu-video-3074117741187995
+album_3039D3C4_2014_8587_4177_132C22E82970.label = 相簿 T-10631081
+map_3486ED57_210B_5DB3_418A_C11F5428F9D4.label = 螢幕擷取畫面 2025-12-13 235510
+map_30119414_2139_E3B5_4159_80016426F3C8.label = 螢幕擷取畫面 2025-12-14 000820
+
+## 彈出視窗
+
+### 內容
+htmlText_3AE4BAD9_22C9_0417_41C0_77B9E2777C6B.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+htmlText_3A759465_2239_0C3F_41B6_100A16504720.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+htmlText_3A7A495A_2237_0415_4190_43CFEB42B77D.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+htmlText_34AE696A_2237_0435_41A3_C0F55BB34ED6.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">三頭渦輪下拉 主要訓練 三頭肌，加強上肢推動力量，並且有助於改善手臂的線條與肌肉平衡。這是一個針對上肢推力動作非常有效的訓練，尤其是對於增強三頭肌的力量有明顯效果。</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_3517DCA3_2239_1C3B_4101_FDA9366F3650.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練 股四頭肌 和 臀大肌，同時也能強化 股二頭肌 和 小腿肌肉。它能有效提升腿部力量，減少膝部受傷風險，是加強下肢力量的有效工具。對於大多數健身者來說，腿推是一個安全、穩定且有效的訓練動作，特別是在腿部力量和肌肉量的增長上具有顯著效果。</SPAN></DIV></BODY></HTML></div>
+htmlText_356D969E_2239_0C0D_41B2_CCDC9B6D40B5.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練 股四頭肌 和 臀大肌，同時也能強化 股二頭肌 和 小腿肌肉。它能有效提升腿部力量，減少膝部受傷風險，是加強下肢力量的有效工具。對於大多數健身者來說，腿推是一個安全、穩定且有效的訓練動作，特別是在腿部力量和肌肉量的增長上具有顯著效果。</SPAN></DIV></BODY></HTML></div>
+htmlText_34B5D16A_223B_0435_41B5_9829A6779264.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練的是 大腿前側肌群（股四頭肌） 和 臀大肌，並對 核心肌群 進行輔助強化。它為使用者提供了穩定性和安全性，適合初學者或需要額外支撐的健身者，但由於固定軌道的設計，使用者的活動範圍會有所限制。這使得它在訓練腿部力量上非常有效，特別是在重視穩定性和安全性時。</SPAN></DIV></BODY></HTML></div>
+htmlText_3A46D259_223B_0417_419A_696855D63175.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練的是 大腿前側肌群（股四頭肌） 和 臀大肌，並對 核心肌群 進行輔助強化。它為使用者提供了穩定性和安全性，適合初學者或需要額外支撐的健身者，但由於固定軌道的設計，使用者的活動範圍會有所限制。這使得它在訓練腿部力量上非常有效，特別是在重視穩定性和安全性時。</SPAN></DIV></BODY></HTML></div>
+htmlText_3502AF48_223F_3C75_4180_9F34D47ECB18.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練部位：背闊肌、前三角肌、斜方肌、肱二頭肌</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">強化背部肌肉，強化背部肌群改善駝背、腰痠背痛等問題</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_3A37E0C6_224F_047D_41A2_C5C556BA6C59.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">主要訓練部位：背闊肌、前三角肌、斜方肌、肱二頭肌</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">強化背部肌肉，強化背部肌群改善駝背、腰痠背痛等問題</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_3A680CC6_2249_1C7D_41C0_05E2DBB64925.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">全身性、高效率的燃脂運動，基本的划船動作，即可用到股四頭肌、後側大腿、小腿、臀部、腹部、肩膀、肱二頭肌、菱形肌、斜方肌和闊背肌等全身約90％的肌肉，相較於其他健身器材都偏集中於特定部位的訓練，划船機訓練則更為全面且能促進身體的協調性。</SPAN></DIV></BODY></HTML></div>
+htmlText_3583E85E_2237_040D_41AB_99552B4BCFA9.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">全身性、高效率的燃脂運動，基本的划船動作，即可用到股四頭肌、後側大腿、小腿、臀部、腹部、肩膀、肱二頭肌、菱形肌、斜方肌和闊背肌等全身約90％的肌肉，相較於其他健身器材都偏集中於特定部位的訓練，划船機訓練則更為全面且能促進身體的協調性。</SPAN></DIV></BODY></HTML></div>
+htmlText_3A4D165E_2239_0C0D_41BD_FD5FDB75D50A.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">又稱纜繩訓練機，它能做出多種訓練動作，不僅可以調整角度、重量，還可以搭配不同的配件，像是手柄、麻繩、踝帶和直桿，來鍛煉每一塊肌肉。比起自由重量軌跡相對固定，非常適合新手使用。不論你是要用cable機練臀；還是要練出性感的背肌，一台cable機滿足所有需求。</SPAN></DIV></BODY></HTML></div>
+htmlText_37DB555E_227B_0C0D_417D_2A93EB026E41.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">可以從慢走開始，逐漸增加強度到快走、慢跑、快跑。你也可以調整角度，有效地訓練上坡跑/走，或者下坡跑/走。</SPAN></DIV></BODY></HTML></div>
+htmlText_3A32F3DB_22D9_040B_41BD_E7BAB1D934AD.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">啞鈴與槓鈴有異曲同工之妙，但比槓鈴更加靈活。它的用途是用於肌力訓練，肌肉複合動作訓練。</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">壺鈴訓練與啞鈴、槓鈴訓練的不同之處在於，壺鈴對於全面提高整體的爆發力更加有效，因此壺鈴便受到很多健身好手的喜愛。</SPAN></DIV></BODY></HTML></div>
+htmlText_34B3C77C_2239_0C0D_41BF_78408EBC5204.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">是一個專門訓練 三角肌 和 肱三頭肌 的有效工具，適合用來增加肩部力量和肌肉體積。由於提供了穩定的運動軌跡，這對初學者和需要額外支撐的人來說非常安全。雖然它的運動範圍較自由肩推有限，但它仍然是一個理想的選擇，特別是對於希望增加肩部力量並減少受傷風險的使用者來說。</SPAN></DIV></BODY></HTML></div>
+htmlText_34C9C275_223F_041F_41AC_3F3B267B03D7.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">是一項針對 胸大肌、三角肌 和 肱三頭肌 的有效訓練動作，適合用於增強上半身推動力量並塑造胸部輪廓。它提供穩定的運動軌跡，對於初學者、康復訓練者以及對肩膀不太靈活的使用者來說，是一個安全且高效的選擇。儘管它限制了活動範圍和核心訓練，但仍然是一個非常好的胸部訓練器材，特別是在增強胸部肌肉力量方面。</SPAN></DIV></BODY></HTML></div>
+htmlText_3A4D3217_224B_041B_41A1_E54E0B9D7933.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">是一項非常有效的腿部後側肌群訓練，特別針對股二頭肌的強化，對於提高運動表現、減少受傷風險、改善膝蓋穩定性等方面有很大幫助。雖然難度較高，但它是提高下肢力量和靈活性的重要動作之一，對運動員和健身愛好者而言，具有極高的價值。</SPAN></DIV></BODY></HTML></div>
+htmlText_3A49A902_2257_05F5_41BC_13A96FEC3C1D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">記得借健身器材需要寫借閱資料</SPAN></DIV></BODY></HTML></div>
+htmlText_3A57C4EE_2239_0C0D_41C0_3DF57F7D549B.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">針對背闊肌、大圓肌、後三角肌 肱二頭肌、斜方肌的鍛鍊。</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">a.腳是放在踏板上，用皮帶繫緊，緊握手柄，膝蓋像胸部彎曲，上半身向前稍微的傾斜，要抬頭挺胸</SPAN></DIV><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">b.用力蹬腿，使腿部伸直，用背闊肌的收縮力將手柄拉到上腹部。當腿部完全的伸直後，身體向後傾斜</SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"/></DIV></BODY></HTML></div>
+htmlText_37188F21_227B_1C37_4177_6B41702E469A.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">飛輪是強度非常高的有氧運動，主要訓練到核心肌群 (軀幹周邊的肌群，腹部、臀部與背部...等)、下肢腿部的肌群，因此對於膝蓋的保護有很好的幫助，甚至還可以增進代謝能力。</SPAN></DIV></BODY></HTML></div>
+htmlText_34EBA23E_2239_040D_418D_4586D08DC609.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:16px;font-family:Arial, Helvetica, sans-serif;">飛輪是強度非常高的有氧運動，主要訓練到核心肌群 (軀幹周邊的肌群，腹部、臀部與背部...等)、下肢腿部的肌群，因此對於膝蓋的保護有很好的幫助，甚至還可以增進代謝能力。</SPAN></DIV></BODY></HTML></div>
+
+### 標題
+window_3A4B065E_2239_0C0D_41AF_67C0962893C2.title = Cable機
+window_34A0B96A_2237_0435_41B0_B1405009AE6F.title = 三頭滑輪下拉
+window_3A7C495A_2237_0415_41B7_AA0F4F727C33.title = 划步
+window_3A59F4ED_2239_0C0F_41C1_086D6136E5AA.title = 划船
+window_3A43D217_224B_041B_41B8_C0EF59DCCB4A.title = 北歐挺
+window_3A3023DB_22D9_040B_41B7_F26258CCB388.title = 啞鈴、壺鈴
+window_3585C85E_2237_040D_41B6_9CA78EA32E58.title = 坐姿划船
+window_3A6E0CC6_2249_1C7D_41B5_139B4BB3948D.title = 坐姿划船
+window_34CBD275_223F_041F_4196_46387171127B.title = 坐姿胸推機
+window_34BB016A_223B_0435_41C0_9870CED9595F.title = 框式深蹲架
+window_3A472259_223B_0417_41BE_E39A6CBF891D.title = 框式深蹲架、槓鈴
+window_3A49C902_2257_05F5_41B2_E634EAF90655.title = 注意事項
+window_35034F47_223F_3C7B_41B8_F0FC8778EFD9.title = 渦輪下拉
+window_3A3110C6_224F_047D_41A3_40DCF558DADE.title = 滑輪下拉
+window_35198CA3_2239_1C3B_41A0_6422FC35E82A.title = 腿推
+window_3573469E_2239_0C0D_41BE_3BEA8F0BCF5E.title = 腿推
+window_34B1977C_2239_0C0D_419F_BC105EE44B18.title = 臂推機
+window_3AE2CAD9_22C9_0417_41BD_617ABCD3B8A1.title = 臂推機
+window_3A777465_2239_0C3F_41BA_BEC332CAE9E7.title = 跑步機
+window_37D9155E_227B_0C0D_41A4_658A67C499B2.title = 跑步機
+window_3766FF21_227B_1C37_41BC_2BD7C22D9BE5.title = 飛輪
+window_34E9D23E_2239_040D_4198_2CBEDEFBAD9B.title = 飛輪
+
+## 線上學習
+
+### 分數名稱
+score1.label = 得分 1
+
+### 問題
+question_005B236F_185F_9A59_41A4_A93868600A6C.title = 健身房在哪一樓？
+question_0DFED626_1858_7DCB_41B5_EFE90A7C8C15.title = 健身房在哪裡？
+question_32B52359_2014_8681_417F_4A995239562E.title = 哪一個常見的健身器具沒有出現在中教大健身房?
+question_0DD622CE_1849_BA5B_4170_CEEFB51DDFF4.title = 哪一個資訊不用登記？
+question_2F9B05D4_2014_8D87_4136_19E5508C1940.title = 這個健身器具是什麼?
+
+### 問題畫面
+quizQuestion_0ED63CF2_185E_E72D_41B4_1408F81ABDB3.ok = OK
+
+### 報告畫面
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.title = - SCORE -
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.completion = Completed
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.questionsCorrect = Correct
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.downloadCSV = Download .csv
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.questionsIncorrect = Incorrect
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.items = Items Found
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.questions = Questions
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.repeat = Repeat
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.submitToLMS = Submit
+quizScore_0ED01CF2_185E_E716_4185_837016D45723.elapsedTime = Time
+
+### 答案
+questionOption_003159C1_185F_9649_41A1_5C2F2E904C20.text = A.一樓
+questionOption_0DA7017A_1849_B63B_41B4_04B4D959A3D1.text = A.學號
+questionOption_0E22657E_1858_9E3A_41B0_99B115F8AC05.text = A.忠毅樓
+questionOption_00E5398A_185F_B6DB_41B4_03DEB546A955.text = B.二樓
+questionOption_0E727A52_1848_EA4A_419D_85002A8A8682.text = B.生日
+questionOption_0E043911_1859_97C9_4184_604AA1F7F8E3.text = B.行政樓
+questionOption_0D40A260_185F_9A46_4192_8753C5BA1AE9.text = C.三樓
+questionOption_0E6ACDFE_1848_AE3A_4193_C18D42923694.text = C.借的日期
+questionOption_0EDC7B14_1858_ABCF_41B3_6934043D759E.text = C.教學樓
+questionOption_0D3C01DE_1858_967A_41A5_8DB576971F05.text = D.地下一樓
+questionOption_0EB844DE_1858_9E7B_4185_8F957A9CD5C4.text = D.求真樓
+questionOption_0E49B26D_1848_7A5E_41B2_56BA915D4D80.text = D.還得日期
+questionOption_2F34956F_2015_8281_41B5_8573AC23B4FA.text = 北歐挺
+questionOption_2F6FE1EA_2015_8580_41BC_E6A19BFBBA3F.text = 槓鈴
+questionOption_2F6A74D8_2015_8380_4195_5CB205BA6E5A.text = 橢圓機
+questionOption_303BBF10_2014_BE80_41B6_D631832E2FB5.text = 滑輪下拉
+questionOption_3001D769_201D_8E81_417E_E965FB626DFA.text = 腿推機
+questionOption_2FD9B28A_201C_8783_418D_39DA65D9A242.text = 臂推機
+questionOption_3026B4C7_201D_8381_41BA_D7E4DF1BB71D.text = 跑步機
+questionOption_2F3D7B49_201B_8680_41B3_421BABAC6175.text = 飛輪
+
+### 超時畫面
+quizTimeout_0ED52CF2_185E_E72D_418A_88B0D38F6571.title = - TIMEOUT -
+quizTimeout_0ED52CF2_185E_E72D_418A_88B0D38F6571.repeat = Repeat
+quizTimeout_0ED52CF2_185E_E72D_418A_88B0D38F6571.score = View Score
+
+## 虛擬導覽
+
+### 標題
+tour.name = Untitled 1
+
+### 說明
